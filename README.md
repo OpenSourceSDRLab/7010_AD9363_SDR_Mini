@@ -1,14 +1,14 @@
 <p><a href="https://www.opensourcesdrlab.com"><img src="images/OpenSourceSDRLab-banner.jpg" alt="OpenSourceSDRLab" width="100%"></a></p>
 
-# 7010_AD9363_SDR_Mini
+# 7010-AD9363-SDR-Mini
 
 Schematic, firmware and documentation for the **OpenSourceSDRLab 7010 AD9363 SDR Mini**, a PlutoSDR-compatible software-defined radio with a Xilinx Zynq-7010 SoC and the Analog Devices AD9363 RF transceiver, with on-board JTAG/UART and FLASH or JTAG boot.
 
 The board is sold in two versions: **with an aluminium enclosure** and **as a bare board without enclosure**. Both versions use the same board, the same schematic and the same factory firmware, so everything in this repository applies to both.
 
 <p align="center">
-  <img src="images/7010_AD9363_SDR_Mini-main.jpg" alt="7010 AD9363 SDR Mini with aluminium enclosure" width="45%">
-  <img src="images/7010_AD9363_SDR_Mini-board.jpg" alt="7010 AD9363 SDR Mini bare board without enclosure" width="45%">
+  <img src="images/7010-AD9363-SDR-Mini-main.jpg" alt="7010 AD9363 SDR Mini with aluminium enclosure" width="45%">
+  <img src="images/7010-AD9363-SDR-Mini-board.jpg" alt="7010 AD9363 SDR Mini bare board without enclosure" width="45%">
 </p>
 
 ## Product links
@@ -41,8 +41,8 @@ The full steps, including firmware update and recovery, are in the **[Quick Star
 
 | Path | Contents |
 |---|---|
-| `hardware/7010_AD9363_SDR_Mini_Schematic.pdf` | Board schematic (PDF) |
-| `hardware/7010_AD9363_SDR_Mini_Schematic_PA-revision.pdf` | Schematic of the revision with a transmit amplifier (ADL5544) and a changed power stage |
+| `hardware/7010-AD9363-SDR-Mini_Schematic.pdf` | Board schematic (PDF) |
+| `hardware/7010-AD9363-SDR-Mini_Schematic_PA-revision.pdf` | Schematic of the revision with a transmit amplifier (ADL5544) and a changed power stage |
 | `docs/` | Quick Start Guide (Markdown and PDF) |
 | `images/` | Product photos |
 
@@ -52,7 +52,7 @@ Large files are attached to the [Releases](../../releases) page instead of being
 
 | File | Contents |
 |---|---|
-| `7010_AD9363_SDR_Mini_firmware_v0.38.zip` | Factory firmware v0.38: `pluto.dfu`, `uboot-env.dfu` (DFU update), `boot.bin`, `fsbl.elf` (flash recovery) |
+| `7010-AD9363-SDR-Mini_firmware_v0.38.zip` | Factory firmware v0.38: `pluto.dfu`, `uboot-env.dfu` (DFU update), `boot.bin`, `fsbl.elf` (flash recovery) |
 | `SHA256SUMS.txt` | SHA-256 checksums of the files above |
 
 Check a download with `shasum -a 256 -c SHA256SUMS.txt` (macOS / Linux) or `certutil -hashfile <file> SHA256` (Windows).

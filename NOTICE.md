@@ -8,7 +8,7 @@ The firmware in the Releases is third-party software and keeps its own licences:
 
 | Component | Files | Owner | Licence |
 |---|---|---|---|
-| PlutoSDR firmware v0.38 (build system, HDL design, device trees, scripts), adapted to this board | `pluto.dfu`, `boot.bin`, `uboot-env.dfu` in `7010_AD9363_SDR_Mini_firmware_v0.38.zip` | Analog Devices, Inc. | as stated in the PlutoSDR firmware sources (`LICENSE.md` of the Analog Devices plutosdr-fw project) |
+| PlutoSDR firmware v0.38 (build system, HDL design, device trees, scripts), adapted to this board | `pluto.dfu`, `boot.bin`, `uboot-env.dfu` in `7010-AD9363-SDR-Mini_firmware_v0.38.zip` | Analog Devices, Inc. | as stated in the PlutoSDR firmware sources (`LICENSE.md` of the Analog Devices plutosdr-fw project) |
 | Linux kernel | inside `pluto.dfu` | the Linux kernel authors | GPL-2.0 |
 | U-Boot | inside `boot.bin` and used with `uboot-env.dfu` | the U-Boot authors | GPL-2.0+ |
 | Buildroot root file system (BusyBox, libiio, other packages) | inside `pluto.dfu` | the respective authors | each package's own licence (mostly GPL / LGPL / BSD / MIT) |

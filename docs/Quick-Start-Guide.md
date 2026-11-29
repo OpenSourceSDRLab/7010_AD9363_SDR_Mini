@@ -1,20 +1,20 @@
 ---
-title: 7010_AD9363_SDR_Mini Quick Start Guide
-product: 7010_AD9363_SDR_Mini
-doc_id: OSSDRLAB-7010_AD9363_SDR_Mini-QSG
+title: 7010-AD9363-SDR-Mini Quick Start Guide
+product: 7010-AD9363-SDR-Mini
+doc_id: OSSDRLAB-7010-AD9363-SDR-Mini-QSG
 version: 1.0
 date: 2026-11-12
-repo: https://github.com/OpenSourceSDRLab/7010_AD9363_SDR_Mini
+repo: https://github.com/OpenSourceSDRLab/7010-AD9363-SDR-Mini
 ---
 
 <!-- ossl:header -->
 <p><a href="https://www.opensourcesdrlab.com"><img src="../images/OpenSourceSDRLab-banner.jpg" alt="OpenSourceSDRLab" width="100%"></a></p>
 
-# 7010_AD9363_SDR_Mini Quick Start Guide
+# 7010-AD9363-SDR-Mini Quick Start Guide
 
 | Product | Document | Version | Date |
 |---|---|---|---|
-| 7010_AD9363_SDR_Mini | OSSDRLAB-7010_AD9363_SDR_Mini-QSG | 1.0 | 2026-11-12 |
+| 7010-AD9363-SDR-Mini | OSSDRLAB-7010-AD9363-SDR-Mini-QSG | 1.0 | 2026-11-12 |
 <!-- /ossl:header -->
 
 ## 1. Overview
@@ -35,7 +35,7 @@ This guide covers the first test, the firmware update over USB (DFU) and the rec
 | PC | Windows, Linux or macOS |
 | PlutoSDR USB drivers (Windows) | Analog Devices: <https://wiki.analog.com/university/tools/pluto/drivers/windows>; the package also installs `dfu-util` |
 | IIO Oscilloscope | Analog Devices: <https://wiki.analog.com/resources/tools-software/linux-software/iio_oscilloscope> |
-| Firmware | `7010_AD9363_SDR_Mini_firmware_v0.38.zip` from the [Releases](../../../releases) page (only for update or recovery) |
+| Firmware | `7010-AD9363-SDR-Mini_firmware_v0.38.zip` from the [Releases](../../../releases) page (only for update or recovery) |
 | Vivado 2021.1 or later, Lab Edition | AMD/Xilinx: <https://www.xilinx.com/support/download.html> (only for flash recovery) |
 
 Other PlutoSDR programs (SDR# or SDR++ with a PlutoSDR plug-in, GNU Radio, MATLAB) work as with an ADALM-PLUTO.
@@ -52,7 +52,7 @@ Other PlutoSDR programs (SDR# or SDR++ with a PlutoSDR plug-in, GNU Radio, MATLA
 | DFU | hold while powering up to start the firmware-update (DFU) mode |
 | LEDs | power, DONE (FPGA configured) and USER (blinks when the firmware is running) |
 
-See `hardware/7010_AD9363_SDR_Mini_Schematic.pdf` for the full schematic.
+See `hardware/7010-AD9363-SDR-Mini_Schematic.pdf` for the full schematic.
 
 ## 4. First test
 
@@ -68,7 +68,7 @@ See `hardware/7010_AD9363_SDR_Mini_Schematic.pdf` for the full schematic.
 
 ## 5. Updating the firmware (DFU)
 
-1. Unzip `7010_AD9363_SDR_Mini_firmware_v0.38.zip`. It contains `pluto.dfu`, `uboot-env.dfu`, `boot.bin` and `fsbl.elf`.
+1. Unzip `7010-AD9363-SDR-Mini_firmware_v0.38.zip`. It contains `pluto.dfu`, `uboot-env.dfu`, `boot.bin` and `fsbl.elf`.
 
 2. Start the board in DFU mode: hold **DFU** while connecting the **OTG** port. Windows shows a **USB download gadget** in the Device Manager.
 
